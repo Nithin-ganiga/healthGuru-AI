@@ -1,0 +1,29 @@
+
+
+# Python cache and build
+__pycache__/
+*.pyc
+*.pkl
+
+# Environment files
+.env
+venv/
+
+# OS & editor
+.DS_Store
+.ipynb_checkpoints/
+
+# Notebooks to ignore
+multiAgent_rag.ipynb
+
+# ----------------------------
+# IMAGES FOLDER RULES
+# -----------------------------
+# Ignore all image files inside Data/images/
+images/*.jpeg
+images/*.jpg
+images/*.png
+
+# But keep the folder structure
+!images/
+!images/.gitkeep
